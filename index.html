@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KYC Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            background: #ffffff;
+            padding: 25px;
+            margin: auto;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 15px 0;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        .row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .row div {
+            flex: 1;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>KYC (Know Your Customer) Form</h2>
+
+    <form>
+
+        <div class="row">
+            <div>
+                <label>First Name</label>
+                <input type="text" required>
+            </div>
+
+            <div>
+                <label>Last Name</label>
+                <input type="text" required>
+            </div>
+        </div>
+
+        <label>Date of Birth</label>
+        <input type="date" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" pattern="[0-9]{10}" placeholder="10-digit number" required>
+
+        <label>Aadhar Number</label>
+        <input type="text" pattern="[0-9]{12}" placeholder="12-digit Aadhar number" required>
+
+        <label>PAN Number</label>
+        <input type="text" placeholder="ABCDE1234F">
+
+        <label>Gender</label>
+        <select>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Permanent Address</label>
+        <textarea rows="3"></textarea>
+
+        <label>Occupation</label>
+        <select>
+            <option>Student</option>
+            <option>Salaried</option>
+            <option>Self-Employed</option>
+            <option>Business</option>
+            <option>Other</option>
+        </select>
+
+        <label>Annual Income</label>
+        <select>
+            <option>Below 2.5L</option>
+            <option>2.5L - 5L</option>
+            <option>5L - 10L</option>
+            <option>Above 10L</option>
+        </select>
+
+        <button type="submit">Submit KYC</button>
+
+    </form>
+</div>
+
+</body>
+</html>
